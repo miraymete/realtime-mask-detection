@@ -1,0 +1,9 @@
+opencv-python==4.10.0.84
+imutils==0.5.4
+numpy==1.26.4
+pandas==2.2.3
+# choose one of the tensorflow variants below based on your environment
+# CPU only (default on many systems)
+tensorflow==2.15.1
+# If you have a compatible NVIDIA GPU and CUDA/cuDNN installed, you can switch to:
+# tensorflow-gpu==2.11.0

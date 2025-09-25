@@ -1,0 +1,25 @@
+# python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+.venv
+venv/
+ENV/
+
+# jupyter and data
+.ipynb_checkpoints/
+*.csv
+*.tsv
+*.log
+*.sqlite3
+
+# models and large binaries (keep paths small in repo)
+models/mask/*.h5
+models/face/*.caffemodel
+models/face/*.prototxt
+
+# os
+.DS_Store
+Thumbs.db
